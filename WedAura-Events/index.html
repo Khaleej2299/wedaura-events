@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WedAura Events & Catering</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0b0b0c;
+    color: #fff;
+}
+
+h1,h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('image1.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 70px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: 1px solid #fff;
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.highlight {
+    height: 70vh;
+    background: url('image2.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.highlight h2 {
+    background: rgba(0,0,0,0.6);
+    padding: 20px 40px;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+}
+
+.team img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.cta {
+    background: linear-gradient(45deg,#000,#111);
+    padding: 80px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #000;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#gallery">Work</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<h1>WedAura</h1>
+<p>Crafting Luxury Weddings & Events</p>
+<a href="https://wa.me/919847040703" class="btn">Book Now</a>
+</header>
+
+<section id="about">
+<h2>About Us</h2>
+<div class="about">
+<p>
+With over 15 years of excellence, WedAura Events & Catering stands as one of the top event companies in Calicut. We specialize in luxury weddings, premium stage décor, and high-end catering experiences.
+</p>
+</div>
+</section>
+
+<div class="highlight">
+<h2>15+ Years of Creating Unforgettable Celebrations</h2>
+</div>
+
+<section id="gallery">
+<h2>Our Signature Work</h2>
+<div class="gallery">
+<img src="image1.jpg">
+<img src="image2.jpg">
+<img src="image3.jpg">
+<img src="image4.jpg">
+</div>
+</section>
+
+<section class="team">
+<div>
+<h2>Our Leadership</h2>
+<img src="owner.jpg">
+<p>Founder & Creative Director</p>
+</div>
+</section>
+
+<section class="cta">
+<h2>Let’s Create Your Dream Event</h2>
+<a href="https://wa.me/919847040703" class="btn">Contact Us</a>
+</section>
+
+<section id="contact">
+<p>📞 9847040703 | 8137906641 | 8157918998</p>
+<p>📍 Calicut - Puthuppadi - Kaithapoyil</p>
+</section>
+
+<footer>
+<p>© 2026 WedAura Events & Catering</p>
+</footer>
+
+</body>
+</html>
